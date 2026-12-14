@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Registration</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+  <h1>Student Registration</h1>
+  <p class="muted">Add students and manage the list in this browser.</p>
+  <form id="studentForm">
+    <label>Full name<input id="name" required maxlength="60" placeholder="e.g. Ayaan Ali"></label>
+    <label>Student ID<input id="studentId" required maxlength="20" placeholder="e.g. ST-001"></label>
+    <label>Class<input id="studentClass" required maxlength="30" placeholder="e.g. Form 2"></label>
+    <button type="submit">Add Student</button>
+  </form>
+  <p id="message" role="status"></p>
+  <h2>Registered Students</h2>
+  <input id="search" placeholder="Search by name, ID or class" aria-label="Search students">
+  <div class="table-wrap"><table><thead><tr><th>Name</th><th>ID</th><th>Class</th><th>Action</th></tr></thead><tbody id="studentList"></tbody></table></div>
+  <button id="clearAll" class="danger" type="button">Delete All Students</button>
+  <p class="note">Note: Data is saved in this browser using localStorage.</p>
+</main>
+<script src="script.js"></script>
+</body></html>
